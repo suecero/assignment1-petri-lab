@@ -46,4 +46,16 @@ public class Microbe{
         }
         return true;
     }
+    public int metabolism(){
+        return (int)Math.ceil(this.size * 3);
+    }
+    public void live(){
+        if(this.alive == true){
+            this.energy -= metabolism();
+            if (energy <= 0){
+                this.alive = false;
+                this.energy = 0;
+            }
+        }
+    }
 }
