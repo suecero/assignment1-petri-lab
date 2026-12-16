@@ -1,0 +1,23 @@
+public class PetriDish{
+    private final String label;
+    private final Microbe[] slots;
+    private int count;
+    private int tickNumber;
+
+    public PetriDish(String label, int capacity) {
+        if(label != null && !label.isBlank()){
+            this.label = label;
+        }
+        else{
+            this.label = "dish";
+        }
+        if(capacity>0 && capacity<=100){
+            this.slots = new Microbe[capacity];
+        }
+        else{
+            this.slots = new Microbe[10];
+        }
+        this.count = 0;
+        this.tickNumber = 0;
+    }
+}
