@@ -91,5 +91,22 @@ public class Microbe{
     public boolean isAlive() {
         return this.alive;
     }
-
+    public boolean setName(String name) {
+        if (name == null || name.isBlank()) {
+            return false;
+        }
+        this.name = name;
+        return true;
+    }
+    public boolean setSize(double size) {
+        if (size < 0.5 || size > 10.0 || Double.isNaN(size)){
+            return false;
+        }
+        this.size = size;
+        return true;
+    }
+    public String toString() {
+        return name + " | " + species + " | gen " + generation + " | energy " + energy + " | size " +
+                size + " | " + (alive?"alive":"dead");
+    }
 }
