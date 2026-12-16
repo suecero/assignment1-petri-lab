@@ -41,4 +41,29 @@ public class PetriDish{
             slots[i].eat(portion);
         }
     }
+    public int tick() {
+        tickNumber++;
+        int before = count;
+        for (int i=0;i<before;i++) {
+            slots[i].live();
+        }
+        int added = 0;
+        for (int i = 0; i < before; i++) {
+            Microbe Clone = slots[i].divide();
+            if (Clone!= null&&add(Clone)) {
+                added++;
+            }
+        }
+        return added;
+    }
+    public int countAlive(){
+        int alive = 0;
+        for (int i= 0;i <count;i++) {
+            if(slots[i].isAlive()) {
+                alive++;
+            }
+        }
+        return alive;
+    }
+    
 }
