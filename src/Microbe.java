@@ -34,4 +34,16 @@ public class Microbe{
         this.generation = 1;
         this.alive = true;
     }
+    public boolean eat(int food){
+        if(this.alive == false || food <=0){
+            return false;
+        }
+        if(food > 100-energy){
+            this.energy = 100;
+        }
+        else{
+            this.energy = this.energy + food;
+        }
+        return true;
+    }
 }
