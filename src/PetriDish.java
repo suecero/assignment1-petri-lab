@@ -97,7 +97,7 @@ public class PetriDish{
                 write++;
             }
         }
-        for (inti=write;i <count; i++){
+        for (int i =write;i <count; i++){
             slots[i]=null;
         }
         int removed=count-write;
