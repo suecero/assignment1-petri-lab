@@ -68,7 +68,7 @@ public class PetriDish{
     public Microbe strongest() {
         Microbe best=null;
         for (int i =0; i <count;i++) {
-            Microbem=slots[i];
+            Microbe m=slots[i];
             if (m.isAlive()&&(best == null || m.getEnergy()>best.getEnergy())) {
                 best = m;
             }
