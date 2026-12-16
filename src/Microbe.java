@@ -70,4 +70,26 @@ public class Microbe{
         this.energy = energy/2;
         return microbeClone;
     }
+    public Microbe(String name, String species) {
+        this(name, species, 50, 1.0);
+    }
+    public String getName() {
+        return this.name;
+    }
+    public String getSpecies() {
+        return this.species;
+    }
+    public double getSize() {
+        return this.size;
+    }
+    public int getEnergy() {
+        return this.energy;
+    }
+    public int getGeneration() {
+        return this.generation;
+    }
+    public boolean isAlive() {
+        return this.alive;
+    }
+
 }
