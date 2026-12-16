@@ -7,6 +7,7 @@ public class Microbe{
     private boolean alive;
 
     public Microbe(String name,String species,int energy,double size){
+        if (name != null && species != null && energy>=0)
         this.name = name;
         this.species = species;
         this.energy = energy;
