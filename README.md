@@ -12,7 +12,7 @@ java -cp out PetriTests
 ![Tests](docs/screenshots/tests.png)
 ## Questions
 **Why is there no setter for species, energy and generation?**
-If energy had some sort of setter, one could set its level above 100 or imbue a dead microbe with energy. A species has no such regulator, because a microbe cannot transform into a different species just as I cannot become a cat. A generation indicates a microbe’s place in the "family tree," so there is no reason to change it.
+If energy had setter, one could set its level above 100 or imbue a dead microbe with energy. A species has no setter, because a microbe cannot transform into a different species just as I cannot become a cat. A generation indicates a microbe’s place in the "family tree," so there is no reason to change it.
 **Why does tick() save `before`, if a daughter could not divide in its first tick anyway?**
 Descendants are added to the array, which means that the value of `count` increases while the loop is executing. Using the `before` variable ensures that the loop iterates only over those microbes that existed at the start of the time step. An offspring organism can have a maximum of 50 units of energy, while 80 units are required for division so it wouldn't be able to divide anyway but thanks to `before`, the code does not rely on this fact.
 **One bug I met and how I fixed it**
