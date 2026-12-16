@@ -20,4 +20,14 @@ public class PetriDish{
         this.count = 0;
         this.tickNumber = 0;
     }
+    public boolean add(Microbe m){
+        if(m == null || count >= slots.length){
+            return false;
+        }
+        else{
+            slots[count] = m;
+            count++;
+            return true;
+        }
+    }
 }
