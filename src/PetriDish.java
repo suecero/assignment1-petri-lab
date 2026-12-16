@@ -30,4 +30,15 @@ public class PetriDish{
             return true;
         }
     }
+    public Microbe get(int index) {
+        if (index >= 0 && index < count) {
+            return slots[index];
+        }
+        return null;
+    }
+    public void feedAll(int portion) {
+        for (int i = 0; i < count; i++) {
+            slots[i].eat(portion);
+        }
+    }
 }
