@@ -20,6 +20,18 @@ public class PetriDish{
         this.count = 0;
         this.tickNumber = 0;
     }
+    public String getLabel() {
+        return label;
+    }
+    public int getCount() {
+        return count;
+    }
+    public int getTickNumber() {
+        return tickNumber;
+    }
+    public int getCapacity() {
+        return slots.length;
+    }
     public boolean add(Microbe m){
         if(m == null || count >= slots.length){
             return false;
