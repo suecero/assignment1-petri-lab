@@ -58,4 +58,16 @@ public class Microbe{
             }
         }
     }
+    public boolean canDivide(){
+        return this.alive && this.energy >= 80;
+    }
+    public Microbe divide(){
+        if (this.canDivide() != true){
+            return null;
+        }
+        Microbe microbeClone = new Microbe(name + "-g" + (generation+1), species, energy/2, size);
+        microbeClone.generation = generation + 1;
+        this.energy = energy/2;
+        return microbeClone;
+    }
 }
